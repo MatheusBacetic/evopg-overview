@@ -8,6 +8,18 @@ Microempreendedores e freelancers brasileiros perdem horas semanais gerenciando 
 ## 💡 A Solução (EvoPG)
 Um sistema ERP rápido, responsivo e direto ao ponto, criado para automatizar a gestão de clientes, controle de caixa e serviços, desenhado especificamente para a realidade do MEI e do pequeno empreendedor.
 
+## 📸 Interface do Sistema
+Abaixo estão as capturas do sistema em funcionamento:
+
+### Analista Virtual
+![Analista Virtual](./assets/analista%20virtual.png)
+
+### Fluxo Kanban
+![Kanban](./assets/kanban.png)
+
+### Gestão de Pedidos
+![Pedidos](./assets/pedidos.png)
+
 ## ⚙️ Arquitetura e Stack Tecnológico
 Para garantir máxima performance, renderização instantânea e controle total sobre a gestão de estado, o sistema foi construído **sem a dependência de bibliotecas de terceiros pesadas**.
 
@@ -18,5 +30,3 @@ Para garantir máxima performance, renderização instantânea e controle total 
 ## 🔍 Amostra de Código
 Para avaliação técnica da minha lógica de programação, indentação e estruturação, disponibilizei na pasta `/code-snippets` alguns módulos essenciais isolados (ex: integração com APIs e manipulação de estado em Vanilla JS).
 
-## 🚀 Status do Projeto
-Fase atual: Desenvolvimento do módulo de [inserir módulo atual, ex: Dashboard Financeiro] e preparação para MVP.
